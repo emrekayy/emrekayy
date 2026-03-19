@@ -36,5 +36,5 @@ I am particularly interested in **computer vision**, **machine learning**, and *
 
 ## 📫 Contact
 - 📧 Email: kayaemre5@icloud.com  
-- 💼 LinkedIn: https://www.linkedin.com/in/emre-kaya-168587234
+- 💼 LinkedIn: https://www.linkedin.com/in/kaya-emre-ce
 
